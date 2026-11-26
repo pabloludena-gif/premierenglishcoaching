@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#091c35">
+  <meta name="description" content="Acompañamiento académico personalizado en inglés para estudiantes de 1.º a 8.º grado.">
+  <title>Premier English Coaching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Premier English Coaching - inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <path d="M13 10h27a12 12 0 0 1 12 12v23H25A12 12 0 0 1 13 33V10Z" fill="none" stroke="currentColor" stroke-width="3"/>
+            <path d="M25 22h15M25 31h15M25 40h9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M13 33v18h39" fill="none" stroke="#d7ad55" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>Premier</strong>
+          <span>English Coaching</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" data-route="inicio">Inicio</a>
+        <a href="#sobre-mi" data-route="sobre-mi">Sobre mí</a>
+        <a href="#servicios" data-route="servicios">Servicios</a>
+        <a href="#inscribete" data-route="inscribete">Inscríbete</a>
+        <a href="#agenda" data-route="agenda">Agenda</a>
+        <a href="#testimonios" data-route="testimonios">Testimonios</a>
+        <a href="#recursos" data-route="recursos">Recursos</a>
+        <a href="#contacto" data-route="contacto">Contacto</a>
+        <a href="#preguntas-frecuentes" data-route="preguntas-frecuentes">FAQ</a>
+      </nav>
+      <a class="header-cta" href="#agenda">Reserva una cita</a>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64">
+              <path d="M13 10h27a12 12 0 0 1 12 12v23H25A12 12 0 0 1 13 33V10Z" fill="none" stroke="currentColor" stroke-width="3"/>
+              <path d="M25 22h15M25 31h15M25 40h9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <path d="M13 33v18h39" fill="none" stroke="#d7ad55" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-copy"><strong>Premier</strong><span>English Coaching</span></span>
+        </a>
+        <p>Acompañamiento personalizado en inglés para estudiantes de 1.º a 8.º grado.</p>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <a href="mailto:pabloludenaord30@gmail.com">pabloludenaord30@gmail.com</a>
+        <a href="https://wa.me/593998066799" target="_blank" rel="noopener">WhatsApp: +593 99 806 6799</a>
+        <p>Clases online desde cualquier lugar.</p>
+      </div>
+      <div>
+        <h2>Horario</h2>
+        <p>Lunes a viernes<br>8:00 a. m. – 16:00 p. m.</p>
+        <p>Sábado y domingo<br>Cerrado</p>
+      </div>
+      <div class="footer-action">
+        <a class="button button-gold" href="#agenda">Reserva tu cita gratuita</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Premier English Coaching</span>
+      <nav aria-label="Políticas">
+        <a href="#politicas">Políticas</a>
+        <a href="#cancelacion">Cancelación</a>
+        <a href="#privacidad">Privacidad</a>
+        <a href="#terminos">Términos</a>
+        <a href="#pagos">Pagos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
