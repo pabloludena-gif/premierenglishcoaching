@@ -43,7 +43,7 @@ const pages = {
       <div class="trust-inner">
         <div class="trust-item"><span class="trust-icon">✓</span>Sesiones individuales</div>
         <div class="trust-item"><span class="trust-icon">1–8</span>Grados escolares</div>
-        <div class="trust-item"><span class="trust-icon">C1</span>Certificación avanzada</div>
+        <div class="trust-item"><span class="trust-icon">C1</span>Profesor con certificación avanzada</div>
       </div>
     </section>
     <section class="section">
