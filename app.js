@@ -71,7 +71,13 @@ const pages = {
     ${pageHero("Conoce al fundador", "Sobre mí", "Enseñanza clara, estratégica y adaptada al ritmo de cada estudiante.")}
     <section class="section">
       <div class="section-inner split">
-        <div class="portrait-card" aria-label="Pablo Ludeña"><div class="portrait-monogram">PL</div></div>
+        <div class="portrait-card">
+  <img
+    src="./pablo-ludena.jpg"
+    alt="Pablo Ludeña, fundador de Premier English Coaching"
+    class="portrait-image"
+  >
+</div>
         <div>
           <span class="section-kicker">Pablo Ludeña</span>
           <h2 style="font-size:42px">Fundador de Premier English Coaching</h2>
