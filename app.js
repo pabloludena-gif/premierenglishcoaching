@@ -31,7 +31,7 @@ const pages = {
         <div class="hero-copy">
           <span class="eyebrow">Aprendizaje académico en inglés</span>
           <h1>Inglés académico con <em>claridad y confianza.</em></h1>
-          <p class="hero-lead">Acompañamiento personalizado para estudiantes de 1.º a 8.º grado: comprensión lectora, escritura y tareas escolares.</p>
+          <p class="hero-lead">Acompañamiento personalizado para estudiantes de 4.º a 10.º grado: comprensión lectora, escritura y tareas escolares.</p>
           <div class="hero-actions">
             <a class="button button-gold" href="#agenda">Reserva una cita gratuita</a>
             <a class="button button-outline" href="#servicios">Conoce nuestros planes</a>
@@ -42,7 +42,7 @@ const pages = {
     <section class="trust-bar">
       <div class="trust-inner">
         <div class="trust-item"><span class="trust-icon">✓</span>Sesiones individuales</div>
-        <div class="trust-item"><span class="trust-icon">1–8</span>Grados escolares</div>
+        <div class="trust-item"><span class="trust-icon">4–10</span>Grados escolares</div>
         <div class="trust-item"><span class="trust-icon">C1</span>Profesor con certificación avanzada</div>
       </div>
     </section>
@@ -103,9 +103,9 @@ const pages = {
           <p class="section-lead">Nuestro servicio no consiste únicamente en hacer tareas: enseña a pensar, escribir y resolver ejercicios en inglés de forma clara y estructurada.</p>
         </div>
         <div class="plans-grid">
-          <article class="plan"><span class="plan-grade">1.º a 3.º grado</span><h3>Plan Junior</h3><div class="plan-price"><strong>$45</strong><span>/ mes</span></div><ul><li>Sesión semanal de 30 minutos</li><li>Apoyo en vocabulario y comprensión</li><li>Organización de tareas escolares</li><li>Comunicación clara con la familia</li></ul><a class="button button-primary" href="#inscribete">Solicitar este plan</a></article>
-          <article class="plan featured"><span class="plan-badge">Más elegido</span><span class="plan-grade">4.º a 6.º grado</span><h3>Plan Standard</h3><div class="plan-price"><strong>$55</strong><span>/ mes</span></div><ul><li>Sesión semanal de 60 minutos</li><li>Lectura y escritura académica</li><li>Resolución guiada de tareas</li><li>Seguimiento continuo del progreso</li></ul><a class="button button-gold" href="#inscribete">Solicitar este plan</a></article>
-          <article class="plan"><span class="plan-grade">7.º a 8.º grado</span><h3>Plan Avanzado</h3><div class="plan-price"><strong>$65</strong><span>/ mes</span></div><ul><li>Sesión semanal de 60 minutos</li><li>Producción escrita avanzada</li><li>Análisis de textos y ejercicios</li><li>Estrategias de estudio y autonomía</li></ul><a class="button button-primary" href="#inscribete">Solicitar este plan</a></article>
+          <article class="plan"><span class="plan-grade">4.º a 6.º grado</span><h3>Plan Junior</h3><div class="plan-price"><strong>$45</strong><span>/ mes</span></div><ul><li>Sesión semanal de 30 minutos</li><li>Apoyo en vocabulario y comprensión</li><li>Organización de tareas escolares</li><li>Comunicación clara con la familia</li></ul><a class="button button-primary" href="#inscribete">Solicitar este plan</a></article>
+          <article class="plan featured"><span class="plan-badge">Más elegido</span><span class="plan-grade">7.º a 8.º grado</span><h3>Plan Standard</h3><div class="plan-price"><strong>$55</strong><span>/ mes</span></div><ul><li>Sesión semanal de 60 minutos</li><li>Lectura y escritura académica</li><li>Resolución guiada de tareas</li><li>Seguimiento continuo del progreso</li></ul><a class="button button-gold" href="#inscribete">Solicitar este plan</a></article>
+          <article class="plan"><span class="plan-grade">9.º a 10.º grado</span><h3>Plan Avanzado</h3><div class="plan-price"><strong>$65</strong><span>/ mes</span></div><ul><li>Sesión semanal de 60 minutos</li><li>Producción escrita avanzada</li><li>Análisis de textos y ejercicios</li><li>Estrategias de estudio y autonomía</li></ul><a class="button button-primary" href="#inscribete">Solicitar este plan</a></article>
         </div>
       </div>
     </section>
@@ -144,9 +144,9 @@ const pages = {
     ${pageHero("Biblioteca gratuita", "Recursos", "Herramientas prácticas, guías y materiales elaborados para apoyar el aprendizaje en casa.")}
     <section class="section"><div class="section-inner">
       <div class="resource-grid">
-        <article class="resource-card"><span class="resource-tag">PDF</span><h3>Fundamentos del inglés para 1.º a 3.º grado</h3><p>Apoyo fundamental para comenzar a desarrollar habilidades académicas en inglés.</p><a href="https://drive.google.com/file/d/1dYhpYBDvUu08MUEpEFFKnBmBuof4ZFJa/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
-        <article class="resource-card"><span class="resource-tag">PDF</span><h3>4.º a 6.º grado: consolidación y dominio básico</h3><p>Recursos para consolidar el aprendizaje y avanzar con mayor seguridad.</p><a href="https://drive.google.com/file/d/1lR2tz1A0ZW76u79rIPJ97oxBSt398Wao/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
-        <article class="resource-card"><span class="resource-tag">PDF</span><h3>7.º y 8.º grado: dominio académico avanzado</h3><p>Orientación para fortalecer habilidades académicas y preparación avanzada.</p><a href="https://drive.google.com/file/d/10J99EKTBccwH2kZUv5jEAia_tInE-uKj/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
+        <article class="resource-card"><span class="resource-tag">PDF</span><h3>Fundamentos del inglés para 4.º a 6.º grado</h3><p>Apoyo fundamental para comenzar a desarrollar habilidades académicas en inglés.</p><a href="https://drive.google.com/file/d/1dYhpYBDvUu08MUEpEFFKnBmBuof4ZFJa/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
+        <article class="resource-card"><span class="resource-tag">PDF</span><h3>7.º a 8.º grado: consolidación y dominio básico</h3><p>Recursos para consolidar el aprendizaje y avanzar con mayor seguridad.</p><a href="https://drive.google.com/file/d/1lR2tz1A0ZW76u79rIPJ97oxBSt398Wao/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
+        <article class="resource-card"><span class="resource-tag">PDF</span><h3>9.º y 10.º grado: dominio académico avanzado</h3><p>Orientación para fortalecer habilidades académicas y preparación avanzada.</p><a href="https://drive.google.com/file/d/10J99EKTBccwH2kZUv5jEAia_tInE-uKj/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
         <article class="resource-card"><span class="resource-tag">PDF</span><h3>Cómo ayudar con la tarea de inglés</h3><p>Una guía práctica para apoyar al estudiante sin generar confusión.</p><a href="https://drive.google.com/file/d/1ERs_-b2k4CaWvOmzOmmJ5TVNOUlSkpXU/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
         <article class="resource-card"><span class="resource-tag">PDF</span><h3>Preparación para una clase online efectiva</h3><p>Claves para organizar el entorno, materiales y rutina antes de cada sesión.</p><a href="https://drive.google.com/file/d/1xqO1NkSt3fS5GSIJE44ZScQ_DKhNHOUD/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
         <article class="resource-card"><span class="resource-tag">PDF</span><h3>Señales de necesidad de ayuda adicional</h3><p>Indicadores para reconocer cuándo tu hijo/a necesita apoyo adicional en inglés.</p><a href="https://drive.google.com/file/d/14_d69BaoJFoIFAwLDsvuTNlyBb9LMQMI/view?usp=sharing" target="_blank" rel="noopener">Abrir guía →</a></article>
