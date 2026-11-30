@@ -148,22 +148,17 @@ h1, h2, h3 { margin-top: 0; }
   color: var(--navy); position: relative; overflow: hidden;
 }
 .portrait-card {
-  min-height: 460px;
   border-radius: 8px;
-  position: relative;
   overflow: hidden;
-  background: linear-gradient(145deg, #dbe6ee, #fff);
+  background: #f3f3f3;
   border: 1px solid var(--line);
 }
 
 .portrait-image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
   display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 .portrait-monogram { position: relative; z-index: 2; width: 180px; height: 180px; display: grid; place-items: center; border-radius: 50%; background: var(--navy); color: var(--gold-light); font-family: "Libre Baskerville", serif; font-size: 70px; box-shadow: var(--shadow); }
 .pillar-grid { display: grid; gap: 14px; margin-top: 26px; }
